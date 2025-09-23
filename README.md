@@ -1,15 +1,7 @@
 <!DOCTYPE html>
 <html>
     <head>
-        <script src="https://aframe.io/releases/1.7.0/aframe.min.js"></script>
-    </head>
-    <body>
-         <meta charset="utf-8">
-  <title>A-Frame with Countdown and Background Music</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-
-
-      <!-- Audio element -->
+         <!-- Audio element -->
     <audio id="bg-music" loop>
       <source src="INSERT SOURCE PATH" type="audio/mpeg">
       Your browser does not support the audio element.
@@ -18,7 +10,12 @@
     <!-- UI elements -->
     <button id="start-button">Start Experience</button>
     <div id="countdown">3</div>
- 
+
+        <script src="https://aframe.io/releases/1.7.0/aframe.min.js"></script>
+     <meta charset="utf-8">
+  <title>A-Frame with Countdown and Background Music</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
 <style>
       body { margin: 0; overflow: hidden; }
 
@@ -49,9 +46,10 @@
         text-shadow: 4px 4px 10px rgba(0,0,0,0.7);
       }
     </style>
- 
 
-
+    </head>
+    <body>
+        
       
   
       <a-scene>
@@ -241,5 +239,6 @@
                 <a-cursor></a-cursor>
             </a-camera>
         </a-scene>
+   
     </body>
 </html>
